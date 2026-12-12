@@ -1,0 +1,23 @@
+tests/cases/standalone/common/alter/alter_table_options.result
+  s_5a35534c9e6de0::t_14c00439f104ab 311-314,334,359-390
+  s_5a35534c9e6de0::t_7797a5b4545cc5 391
+tests/cases/standalone/common/alter/alter_table_options.sql
+  s_5a35534c9e6de0::t_12a4d0bea8a8c9 75-76,82-86
+  s_5a35534c9e6de0::t_be7cb06e25f142 87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b5773c99a92d0f9b408f196743473231ed2bf552",
+  "prompts": {},
+  "sessions": {
+    "s_5a35534c9e6de0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25478-1796-78d0-a315-327bfcd7579d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "WenyXu <wenymedia@gmail.com>"
+    }
+  }
+}
