@@ -1,0 +1,14 @@
+tests/perf/test_ci_runner_scripts.py
+  h_623774b620da8e 622-623
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0a22c8d4f23fec6d6c57ee98a64c4ded325cdf3d",
+  "prompts": {},
+  "humans": {
+    "h_623774b620da8e": {
+      "author": "WenyXu <wenymedia@gmail.com>"
+    }
+  }
+}
