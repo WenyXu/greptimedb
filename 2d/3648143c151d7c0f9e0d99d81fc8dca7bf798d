@@ -1,0 +1,39 @@
+tests/compatibility/wire/sketch_rank/legacy_rank.pb
+  s_db3d5f6e869f4d::t_701a26cfeba77e 1-2
+src/common/function/src/scalars/iceberg_hash.rs
+  s_db3d5f6e869f4d::t_9e60bbc871dc60 497
+src/common/sketch/src/kll.rs
+  s_db3d5f6e869f4d::t_3d4969493dd90c 22,73-92,104-128,178-217
+src/partition/src/collider.rs
+  s_db3d5f6e869f4d::t_19a928bf03cc4d 55-56,64-72
+src/partition/src/function.rs
+  s_db3d5f6e869f4d::t_40afbd9345bb36 26,74-87,91,152,157,162,302-317
+src/partition/src/utils/split.rs
+  s_db3d5f6e869f4d::t_c6928c04996c24 31,52,105,108-110,141,340-341,356,376,380,434-436,441,447,449,489,493,531-540,543,553,568,575,657-658,674-675,722,767-810,1308,1314
+src/store-api/src/sketch.rs
+  s_db3d5f6e869f4d::t_109d06a71095d0 25-26
+src/store-api/src/sketch/request.rs
+  s_db3d5f6e869f4d::t_a941af0bc71b7e 52-61,79,154-160,241-246,296-300,303-306,384-419,528,554,603,611,619,643
+src/store-api/src/sketch/response.rs
+  s_db3d5f6e869f4d::t_e2ad691e2c522f 613,654
+tests/compatibility/README.md
+  s_db3d5f6e869f4d::t_71791c3df4e179 46-52
+tests/compatibility/wire/sketch_rank/README.md
+  s_db3d5f6e869f4d::t_5c48be969d0a27 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2d3648143c151d7c0f9e0d99d81fc8dca7bf798d",
+  "prompts": {},
+  "sessions": {
+    "s_db3d5f6e869f4d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a2e4-ecbf-73e3-b74b-7588d4ec6fed",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "WenyXu <wenymedia@gmail.com>"
+    }
+  }
+}
