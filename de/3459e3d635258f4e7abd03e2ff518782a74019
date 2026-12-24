@@ -1,0 +1,21 @@
+src/partition/src/utils/split.rs
+  s_db3d5f6e869f4d::t_7288aeab684b47 134-136,141-142,153,476,480,483,488,490,492,574,582,590,597,603,608,611,619,627,630,657,660,667,674,677,684
+tests/compatibility/README.md
+  s_db3d5f6e869f4d::t_b46b3d56bfbb87 47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "de3459e3d635258f4e7abd03e2ff518782a74019",
+  "prompts": {},
+  "sessions": {
+    "s_db3d5f6e869f4d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a2e4-ecbf-73e3-b74b-7588d4ec6fed",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "WenyXu <wenymedia@gmail.com>"
+    }
+  }
+}
