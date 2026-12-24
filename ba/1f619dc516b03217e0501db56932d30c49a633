@@ -1,0 +1,21 @@
+Cargo.lock
+  s_db3d5f6e869f4d::t_e4a1758a85ef44 6194
+Cargo.toml
+  s_db3d5f6e869f4d::t_ac048251cf4ec2 183
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ba1f619dc516b03217e0501db56932d30c49a633",
+  "prompts": {},
+  "sessions": {
+    "s_db3d5f6e869f4d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a2e4-ecbf-73e3-b74b-7588d4ec6fed",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "WenyXu <wenymedia@gmail.com>"
+    }
+  }
+}
