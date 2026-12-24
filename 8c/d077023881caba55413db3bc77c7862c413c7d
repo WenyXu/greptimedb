@@ -1,0 +1,25 @@
+src/mito2/src/read/scan_region.rs
+  s_2c3efe342bdd67::t_70e0c1c7cd190d 2306-2309
+src/mito2/src/read/scan_util.rs
+  s_2c3efe342bdd67::t_bba2be95c4470d 2043-2046
+src/mito2/src/read/series_scan/prepared/narthex.rs
+  s_2c3efe342bdd67::t_a54c0e82191649 75,549-556,558-560,562,564,573-574,589,601-602,631-632,646-647,665,882,887,892,911,930
+src/mito2/src/series_index/format.rs
+  s_2c3efe342bdd67::t_aec2319394b208 146,160-163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8cd077023881caba55413db3bc77c7862c413c7d",
+  "prompts": {},
+  "sessions": {
+    "s_2c3efe342bdd67": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a284-df38-7710-b748-28efa0897beb",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "WenyXu <wenymedia@gmail.com>"
+    }
+  }
+}
